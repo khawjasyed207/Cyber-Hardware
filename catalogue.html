@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Device catalogue | Cyber Hardware Lab</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="shell header"><a class="brand" href="index.html">Cyber Hardware Lab</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="lab.html">Lab</a><a href="login.html">Sign in</a></nav></div></header>
+<main class="shell"><h1>Device catalogue</h1><p>Choose a device to see its photo, specifications, and parts.</p><div class="filters"><label>Search devices<input id="search" type="search" placeholder="Try Linksys or iPhone"></label><label>Category<select id="category"><option>All devices</option><option>Networking</option><option>Phones</option></select></label><label>Brand<select id="brand"><option value="">All brands</option><option>Linksys</option><option>Apple</option></select></label></div><p id="count" role="status"></p><div class="grid"><article class="card" data-category="Networking" data-brand="Linksys"><a href="router.html"><img src="images/router.jpg" alt="Linksys WRT54GL wireless router"><div><small>Networking</small><h3>Linksys WRT54GL</h3><p>Explore how a router connects a local network to the internet.</p><span class="primary">View details</span></div></a></article><article class="card" data-category="Phones" data-brand="Apple"><a href="iphone.html"><img src="images/iphone.jpg" alt="Back of a white iPhone 13"><div><small>Phones</small><h3>Apple iPhone 13</h3><p>Explore the display, cameras, chip, and wireless connections.</p><span class="primary">View details</span></div></a></article></div></main>
+<footer class="shell">Cyber Hardware Lab · Device learning catalogue</footer>
+</body>
+</html>
